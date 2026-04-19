@@ -1,0 +1,48 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  markdown-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+      - name: Install rumdl
+        run: uv tool install rumdl
+      - name: Lint README
+        run: rumdl check README.md
+      - name: Lint CONTRIBUTING
+        run: rumdl check CONTRIBUTING.md
+      - name: Lint TODO
+        run: rumdl check TODO.md
+
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install awesome-lint
+        run: npm install -g awesome-lint
+      - name: Run awesome-lint
+        run: awesome-lint README.md
+
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress README.md
+          fail: true
