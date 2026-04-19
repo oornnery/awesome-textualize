@@ -100,6 +100,7 @@ Standalone applications for developers: IDEs, debuggers, viewers, and utilities.
 - [ISD](https://github.com/kainctl/isd) - Interactive systemd unit manager.
 - [Jira TUI](https://github.com/whyisdifficult/jiratui) - Jira client for the terminal.
 - [Logmerger](https://github.com/ptmcg/logmerger) - View multiple log files with a merged timeline.
+- [Memray](https://github.com/bloomberg/memray) - Python memory profiler with live TUI mode.
 - [LSP Devtools](https://github.com/swyddfa/lsp-devtools) - Tooling for working with language servers and clients.
 - [Moulti](https://github.com/xavierog/moulti) - CLI-driven TUI that organizes script output into collapsible steps.
 - [Posting](https://github.com/darrenburns/posting) - Beautiful terminal API client (Postman-like).
