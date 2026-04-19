@@ -1,0 +1,26 @@
+# rumdl configuration file
+
+[global]
+disable = ["MD033", "MD041"]
+respect_gitignore = true
+include = [
+    "README.md",
+    "CONTRIBUTING.md",
+    "TODO.md",
+]
+
+[MD013]
+line-length = 0
+code-blocks = false
+tables = false
+headings = true
+
+[MD060]
+enabled = true
+style = "aligned"
+
+[MD072]
+enabled = true
+
+[MD073]
+enabled = true
