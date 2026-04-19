@@ -9,7 +9,7 @@
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![GitHub Actions status](https://github.com/oornnery/awesome-textualize/actions/workflows/lint.yml/badge.svg)](https://github.com/oornnery/awesome-textualize/actions/workflows/lint.yml) [![GitHub stars](https://img.shields.io/github/stars/oornnery/awesome-textualize?style=flat-square&label=stars)](https://github.com/oornnery/awesome-textualize)
 
-A curated list of awesome projects, libraries, and resources related to [Textualize](https://www.textualize.io/) -- the team behind [Textual](https://github.com/Textualize/textual) and [Rich](https://github.com/Textualize/rich).
+A curated list of awesome projects, libraries, and resources for the [Textualize](https://www.textualize.io/) ecosystem -- [Textual](https://github.com/Textualize/textual), [Rich](https://github.com/Textualize/rich), and community.
 
 ## Contents
 
@@ -25,6 +25,9 @@ A curated list of awesome projects, libraries, and resources related to [Textual
 - [Learning & Tutorials](#learning--tutorials)
 - [Testing & Dev Tools](#testing--dev-tools)
 - [Misc & Specialized](#misc--specialized)
+- [Resources](#resources)
+- [Contributing](#contributing)
+- [License](#license)
 
 ---
 
@@ -32,10 +35,10 @@ A curated list of awesome projects, libraries, and resources related to [Textual
 
 Projects maintained by the Textualize organization.
 
-- [Frogmouth](https://github.com/Textualize/frogmouth) - A Markdown browser for your terminal.
-- [Rich](https://github.com/Textualize/rich) - Beautiful terminal formatting: tables, progress bars, trees, syntax highlighting, and more.
+- [Frogmouth](https://github.com/Textualize/frogmouth) - Markdown browser for your terminal.
+- [Rich](https://github.com/Textualize/rich) - Terminal formatting library: tables, progress bars, trees, syntax highlighting.
 - [Rich CLI](https://github.com/Textualize/rich-cli) - Rich output from the command line. Syntax highlighting for many file types.
-- [Textual](https://github.com/Textualize/textual) - The lean application framework for Python. Build sophisticated TUIs with a simple API.
+- [Textual](https://github.com/Textualize/textual) - Application framework for Python. Build sophisticated TUIs with a simple API.
 - [Textual Serve](https://github.com/Textualize/textual-serve) - Serve Textual apps locally in the browser (self-hosted).
 - [Textual Web](https://github.com/Textualize/textual-web) - Run TUIs and terminals in the browser (cloud-hosted).
 - [Toolong](https://github.com/Textualize/toolong) - View, tail, merge, and search log files (plus JSONL).
@@ -45,7 +48,7 @@ Projects maintained by the Textualize organization.
 
 Libraries, widgets, and components for building Textual applications. These are packages you import, not standalone apps.
 
-- [Autocomplete](https://github.com/darrenburns/textual-autocomplete) - Autocomplete dropdowns for Textual apps.
+- [Autocomplete](https://github.com/darrenburns/textual-autocomplete) - Dropdown autocomplete for Textual apps.
 - [Canvas](https://github.com/davep/textual-canvas) - Character-based canvas widget.
 - [Netext](https://github.com/mahrz24/netext) - Graph/network rendering library for the terminal. Integrates with NetworkX.
 - [Color Matic](https://github.com/edward-jazzhands/textual-coloromatic) - Color editor widget.
@@ -58,20 +61,20 @@ Libraries, widgets, and components for building Textual applications. These are 
 - [Forms](https://github.com/holdenweb/textual-wtf) - Form widgets (What The Forms).
 - [FS Picker](https://github.com/davep/textual-fspicker) - Filesystem picker widget for Textual apps.
 - [Hires Canvas](https://github.com/davidfokkema/textual-hires-canvas) - High-resolution canvas widget.
-- [Image](https://github.com/lnqs/textual-image) - Image display widget.
+- [Image](https://github.com/lnqs/textual-image) - Display images in Textual apps.
 - [Palettepal](https://github.com/cdelker/palettepal) - Color palette editor and generator.
-- [PDF](https://github.com/NSPC911/textual-pdf) - PDF viewer widget for Textual apps.
+- [PDF](https://github.com/NSPC911/textual-pdf) - View PDFs in Textual apps.
 - [Pixels](https://github.com/darrenburns/rich-pixels) - Pixel and ASCII art display (Rich-compatible).
 - [Plotext](https://github.com/Textualize/textual-plotext) - Plotext plotting widget wrapper.
-- [QR Code](https://github.com/davep/textual-qrcode) - QR code widget.
+- [QR Code](https://github.com/davep/textual-qrcode) - Generate QR codes in Textual apps.
 - [RichColorPicker](https://github.com/PlusPlusMan/RichColorPicker) - Rich color picker.
-- [Shell](https://github.com/Jason-Lawrence/textual-shell) - Shell widget.
+- [Shell](https://github.com/Jason-Lawrence/textual-shell) - Embed a shell in Textual apps.
 - [Slide Container](https://github.com/edward-jazzhands/textual-slidecontainer) - Sidebar and container widget.
 - [Slider](https://github.com/TomJGooding/textual-slider) - Slider widget.
 - [Snowfall](https://github.com/lllama/textual-snowfall) - Snow animation effect.
 - [Speedups](https://github.com/willmcgugan/textual-speedups) - Performance boosters for Textual.
 - [Tags](https://github.com/Zaloog/textual-tags) - Tag widget.
-- [Terminal](https://github.com/mitosch/textual-terminal) - Terminal emulator widget.
+- [Terminal](https://github.com/mitosch/textual-terminal) - Embed a terminal emulator in Textual apps.
 - [Textual Astview](https://github.com/davep/textual-astview) - Python AST viewing widget library.
 - [Textual Countdown](https://github.com/davep/textual-countdown) - Visual countdown timer widget.
 - [Textual Dad Joke](https://github.com/davep/textual-dad-joke) - Dad joke widget.
@@ -80,7 +83,7 @@ Libraries, widgets, and components for building Textual applications. These are 
 - [Time Piece](https://github.com/ddkasa/textual-timepiece) - Time and clock widget.
 - [TTY](https://github.com/ttygroup/textual-tty) - Terminal emulator widget (VT100/XTerm).
 - [Tuilwindcss](https://github.com/koaning/tuilwindcss) - Tailwind-inspired CSS utility classes for Textual.
-- [Video](https://github.com/firedotguy/textual-video) - Video player widget.
+- [Video](https://github.com/firedotguy/textual-video) - Play videos in Textual apps.
 - [Zandev Widgets](https://github.com/ZandevOxford/zandev_textual_widgets) - Custom widget collection.
 
 ## Developer Tools
@@ -89,7 +92,7 @@ Standalone applications for developers: IDEs, debuggers, viewers, and utilities.
 
 - [Browsr](https://github.com/juftin/browsr) - Pleasant file explorer for the terminal.
 - [Django-TUI](https://github.com/anze3db/django-tui) - Inspect and run Django commands in a TUI.
-- [Dunk](https://github.com/darrenburns/dunk) - Prettier git diffs in the terminal.
+- [Dunk](https://github.com/darrenburns/dunk) - Prettier Git diffs in the terminal.
 - [Gtraceroute](https://github.com/LeviBorodenko/gtraceroute) - Graphical network diagnostics tool.
 - [Harlequin](https://github.com/tconbeer/harlequin) - The DuckDB/SQL IDE for your terminal.
 - [Hexabyte](https://github.com/thetacom/hexabyte) - Modern, modular TUI hex editor.
@@ -114,7 +117,7 @@ Standalone applications for developers: IDEs, debuggers, viewers, and utilities.
 Standalone tools for monitoring, managing, and inspecting systems and services.
 
 - [Blueutil TUI](https://github.com/Zaloog/blueutil-tui) - Bluetooth Low Energy scanner.
-- [DC Metro](https://github.com/HarunFeraidon/dcmetro) - DC Metro live transit info client.
+- [DC Metro](https://github.com/HarunFeraidon/dcmetro) - Live transit info client for DC Metro.
 - [Dolphie](https://github.com/charles-001/dolphie) - Real-time MySQL/MariaDB & ProxySQL monitoring.
 - [PBS TUI](https://github.com/saforem2/pbs-tui) - PBS Pro scheduler TUI for HPC clusters.
 - [Pocker](https://github.com/pommee/Pocker) - Docker management TUI. View containers, logs, stats.
@@ -153,7 +156,6 @@ Standalone apps for personal organization, notes, and task management.
 
 Standalone apps for viewing, querying, and managing data and databases.
 
-- [Kayak](https://github.com/sauljabin/kayak) - ksqlDB interface.
 - [Parq Inspector](https://github.com/jkausti/parq-inspector) - Parquet viewer for the terminal.
 - [PQViewer](https://github.com/thread53/pqviewer) - Apache Parquet viewer.
 - [Sqint](https://github.com/cdelker/sqint) - View, query, and modify SQLite databases.
@@ -177,6 +179,7 @@ Standalone apps for chat, AI interfaces, social media, and news.
 - [Elia](https://github.com/darrenburns/elia) - Terminal ChatGPT client.
 - [GPTTextual](https://github.com/stefankirchfeld/gptextual) - LLM chat client.
 - [Gupshup](https://github.com/kraanzu/gupshup) - Terminal chat application.
+- [Mistral Vibe](https://github.com/mistralai/mistral-vibe) - Minimal CLI coding agent by Mistral.
 - [OSHit](https://github.com/davep/oshit) - HackerNews reader.
 - [Toad](https://github.com/batrachianai/toad) - Terminal front-end for AI coding tools.
 - [Tooi](https://codeberg.org/ihabunek/tooi) - Mastodon/Pleroma client.
@@ -190,7 +193,7 @@ Standalone apps for games, art, music, and entertainment.
 - [Evolve Words](https://github.com/davep/evolve-words) - Evolution visualization via mutation.
 - [FivePyFive](https://github.com/davep/fivepyfive) - An annoying puzzle for the terminal.
 - [Flameshow](https://github.com/laixintao/flameshow) - Terminal flamegraph viewer.
-- [Mandelbrot](https://github.com/davep/textual-mandelbrot) - Mandelbrot set explorer.
+- [Mandelbrot](https://github.com/davep/textual-mandelbrot) - Fractal explorer for the terminal.
 - [Mlauncher CLI](https://github.com/drHyperion451/mlauncher-cli) - Doom2 Master Levels launcher.
 - [PyMusicTerm](https://github.com/ZachVFXX/PyMusicTerm) - Music player in the terminal.
 - [Quizzical](https://github.com/davep/quizzical) - Terminal trivia quiz.
@@ -234,18 +237,17 @@ Testing frameworks, development tools, and editor integrations.
 Niche standalone apps that don't fit other categories.
 
 - [Baca](https://github.com/wustho/baca) - TUI ebook reader.
-- [Dip Coater](https://github.com/IvS-KULeuven/dip_coater) - Dip coater motor controller.
+- [Dip Coater](https://github.com/IvS-KULeuven/dip_coater) - Motor controller for dip coaters.
 - [DooPass](https://github.com/doopath/PasswordManager) - TUI password manager.
 - [FV-1 Programmer](https://github.com/audiofab/fv1_programmer) - Audiofab Easy Spin effects pedal UI.
 - [Gridinfo](https://github.com/davep/gridinfo) - Second Life grid stats viewer.
 - [JPTerm](https://github.com/davidbrochart/jpterm) - Jupyter in the terminal.
 - [Jtree](https://github.com/oleksis/jtree) - JSON display in a tree view.
-- [Langchain Serve](https://github.com/jina-ai/langchain-serve) - babyagi-as-a-service playground.
+- [LangChain Serve](https://github.com/jina-ai/langchain-serve) - babyagi-as-a-service playground.
 - [Meine](https://github.com/Balaji01-4D/meine) - Terminal dashboard.
 - [Net](https://github.com/JulioPDX/net-textual) - Network information TUI.
 - [Paita](https://github.com/villekr/paita) - AWS profile management TUI.
 - [SkyLab](https://github.com/SerhiiStets/skylab) - Rocket launch tracker.
-- [Sphoin](https://github.com/Parsecom/sphoin) - TUI for sphoin.app.
 - [Tab Pal](https://github.com/ben-n93/tab-pal) - Tableau color palette editor.
 - [Terminal Launcher](https://github.com/falldeaf/termlauncher) - Key-based application launcher.
 - [Textual TUI Skill](https://github.com/aperepel/textual-tui-skill) - Claude Code skill for building Textual TUIs.
@@ -265,7 +267,7 @@ Niche standalone apps that don't fit other categories.
 
 ## Contributing
 
-Contributions are welcome! Please read the [contribution guidelines](https://github.com/oornnery/awesome-textualize/blob/main/CONTRIBUTING.md) first.
+Contributions are welcome! Please read the [contribution guidelines](https://github.com/oornnery/awesome-textualize/blob/master/CONTRIBUTING.md) first.
 
 ## License
 
