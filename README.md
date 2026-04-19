@@ -1,7 +1,7 @@
 <!--lint disable awesome-git-repo-age-->
 <p align="center">
   <br />
-    <img src="media/awesome-textualize.svg" width="400" alt="Awesome Textualize"/>
+    <img src="media/awesome-textualize.svg" width="100%" alt="Awesome Textualize"/>
   <br />
 </p>
 
